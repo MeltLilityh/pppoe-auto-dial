@@ -1,4 +1,4 @@
-# PPPoE 开机自动拨号（PPPoEAutoDial）
+﻿# PPPoE 开机自动拨号（PPPoEAutoDial）
 
 > Windows 开机后自动完成 PPPoE 宽带拨号，避免 NCSI 探测失败导致的
 > 「需登录的热点」误判与 `msftconnecttest.com` 弹窗。
@@ -156,7 +156,7 @@ Unregister-ScheduledTask -TaskName 'PPPoEAutoDial' -Confirm:$false
 outputs/
 ├── AutoDial-PPPoE.ps1          # 拨号工作脚本（由计划任务调用）
 ├── Install-AutoDialTask.ps1    # 安装器（写全局电话簿、加密凭据、注册任务）
-├── README-验证说明.md          # 本文档
+├── README.md          # 本文档
 ├── LICENSE                     # MIT 许可证
 └── .gitignore                  # 排除日志与凭据文件
 ```
