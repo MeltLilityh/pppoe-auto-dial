@@ -1,4 +1,4 @@
-﻿# PPPoE 开机自动拨号（PPPoEAutoDial）
+# PPPoE 开机自动拨号（PPPoEAutoDial）
 
 > Windows 开机后自动完成 PPPoE 宽带拨号，避免 NCSI 探测失败导致的
 > 「需登录的热点」误判与 `msftconnecttest.com` 弹窗。
